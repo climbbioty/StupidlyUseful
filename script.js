@@ -20,4 +20,4 @@
 
       empty.hidden = visible !== 0;
     });
-  })();
+  }
