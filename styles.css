@@ -1,0 +1,134 @@
+  .directory {
+      --ink: #20251f;
+      --muted: #687168;
+      --line: #e3e7df;
+      --accent: #42664c;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem;
+      color: var(--ink);
+      font: 16px/1.5 system-ui, sans-serif;
+  }
+
+  .directory * {
+      box-sizing: border-box;
+  }
+
+  .directory-header {
+      max-width: 680px;
+      margin-bottom: 2rem;
+  }
+
+  .directory-kicker {
+      margin: 0 0 .5rem;
+      color: var(--accent);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+  }
+
+  .directory h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      letter-spacing: -.04em;
+      line-height: 1.08;
+  }
+
+  .directory-intro {
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin: .9rem 0 0;
+  }
+
+  .directory-search {
+      display: block;
+      width: 100%;
+      max-width: 620px;
+      margin: 1.75rem 0 2.5rem;
+      padding: .9rem 1rem;
+      border: 1px solid #cbd2c8;
+      border-radius: 10px;
+      font: inherit;
+  }
+
+  .directory-search:focus {
+      outline: 3px solid #d8e6d9;
+      border-color: var(--accent);
+  }
+
+  .directory-group {
+      margin: 2.5rem 0;
+  }
+
+  .directory-group h2 {
+      margin: 0 0 1rem;
+      font-size: 1.35rem;
+      letter-spacing: -.02em;
+  }
+
+  .category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+  }
+
+  .category-card {
+      display: block;
+      min-height: 150px;
+      padding: 1.2rem;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      color: inherit;
+      text-decoration: none;
+      background: #fff;
+      transition: border-color .15s, transform .15s, box-shadow .15s;
+  }
+
+  .category-card:hover,
+  .category-card:focus-visible {
+      border-color: #9caf9d;
+      box-shadow: 0 8px 24px #1e332012;
+      transform: translateY(-2px);
+  }
+
+  .category-icon {
+      display: block;
+      margin-bottom: .65rem;
+      font-size: 1.45rem;
+  }
+
+  .category-card h3 {
+      margin: 0;
+      font-size: 1.08rem;
+  }
+
+  .category-card p {
+      margin: .35rem 0 0;
+      color: var(--muted);
+      font-size: .94rem;
+  }
+
+  .no-results {
+      color: var(--muted);
+  }
+
+  @media (max-width: 760px) {
+      .category-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+  }
+
+  @media (max-width: 520px) {
+      .directory {
+          padding-top: 2rem;
+      }
+
+      .category-grid {
+          grid-template-columns: 1fr;
+      }
+
+      .category-card {
+          min-height: auto;
+      }
+  }
