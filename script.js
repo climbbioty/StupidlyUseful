@@ -1,4 +1,4 @@
-  (() => {
+  function search() {
     const input = document.getElementById('category-search');
     const cards = [...document.querySelectorAll('.directory .category-card')];
     const groups = [...document.querySelectorAll('.directory .directory-group')];
