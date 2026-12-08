@@ -13,7 +13,88 @@
 <body>
   <h1>Stupidly Useful</h1>
 
- 
+<main class="directory">
+  <header class="directory-header">
+    <p class="directory-kicker">A practical reference</p>
+    <h1>Useful to know</h1>
+    <p class="directory-intro">Clear, practical guides for the situations you hope never come up—but are glad to be ready for.</p>
+    <label for="category-search"><strong>Find a topic</strong></label>
+    <input class="directory-search" id="category-search" type="search" placeholder="Try “bear”, “power outage”, or “first aid”…" autocomplete="off">
+  </header>
+
+  <section class="directory-group" aria-labelledby="outdoors-heading">
+    <h2 id="outdoors-heading">Outdoors &amp; nature</h2>
+    <div class="category-grid">
+      <a class="category-card" href="/wildlife-encounters" data-search="wildlife encounters bears moose snakes crocodiles animals outdoors nature">
+        <span class="category-icon" aria-hidden="true">🐾</span><h3>Wildlife encounters</h3><p>How to respond around bears, moose, snakes, and other animals.</p>
+      </a>
+      <a class="category-card" href="/weather-hazards" data-search="weather natural hazards lightning flood wildfire heat blizzard storm">
+        <span class="category-icon" aria-hidden="true">⛈️</span><h3>Weather &amp; natural hazards</h3><p>Prepare for lightning, floods, wildfire, extreme heat, and storms.</p>
+      </a>
+      <a class="category-card" href="/outdoor-skills" data-search="outdoor skills navigation shelter water hiking camping trip preparation">
+        <span class="category-icon" aria-hidden="true">🧭</span><h3>Outdoor skills</h3><p>Navigation, shelter, water, and practical trip preparation.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="directory-group" aria-labelledby="home-heading">
+    <h2 id="home-heading">Home &amp; everyday</h2>
+    <div class="category-grid">
+      <a class="category-card" href="/home-emergencies" data-search="home emergencies gas smell power outage water leak kitchen fire">
+        <span class="category-icon" aria-hidden="true">🏠</span><h3>Home emergencies</h3><p>What to do about outages, leaks, gas smells, and household fires.</p>
+      </a>
+      <a class="category-card" href="/first-aid-health" data-search="first aid health injury symptoms medicine medical emergency">
+        <span class="category-icon" aria-hidden="true">🩹</span><h3>First aid &amp; health</h3><p>Basic care, common symptoms, and when to seek urgent help.</p>
+      </a>
+      <a class="category-card" href="/everyday-fixes" data-search="everyday fixes household maintenance repair plumbing stain appliance">
+        <span class="category-icon" aria-hidden="true">🛠️</span><h3>Everyday fixes</h3><p>Simple fixes and maintenance for common household problems.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="directory-group" aria-labelledby="life-heading">
+    <h2 id="life-heading">On the move &amp; online</h2>
+    <div class="category-grid">
+      <a class="category-card" href="/roadside-problems" data-search="roadside problems car breakdown flat tire accident stranded driving">
+        <span class="category-icon" aria-hidden="true">🚗</span><h3>Roadside problems</h3><p>Breakdowns, flat tires, accidents, and getting stranded.</p>
+      </a>
+      <a class="category-card" href="/digital-problems" data-search="digital problems hacked account lost device scam online password security">
+        <span class="category-icon" aria-hidden="true">🔐</span><h3>Digital problems</h3><p>Recover accounts, secure lost devices, and respond to scams.</p>
+      </a>
+      <a class="category-card" href="/documents-and-money" data-search="important documents money identity replace passport records finance">
+        <span class="category-icon" aria-hidden="true">📄</span><h3>Documents &amp; money</h3><p>Keep essential records accessible and know how to replace them.</p>
+      </a>
+    </div>
+  </section>
+
+  <p class="no-results" id="no-results" hidden>No categories match that search. Try another word.</p>
+</main>
+
+<script>
+  (() => {
+    const input = document.getElementById('category-search');
+    const cards = [...document.querySelectorAll('.directory .category-card')];
+    const groups = [...document.querySelectorAll('.directory .directory-group')];
+    const empty = document.getElementById('no-results');
+
+    input.addEventListener('input', () => {
+      const query = input.value.trim().toLowerCase();
+      let visible = 0;
+
+      cards.forEach(card => {
+        const matches = !query || `${card.textContent} ${card.dataset.search}`.toLowerCase().includes(query);
+        card.hidden = !matches;
+        if (matches) visible++;
+      });
+
+      groups.forEach(group => {
+        group.hidden = !group.querySelector('.category-card:not([hidden])');
+      });
+
+      empty.hidden = visible !== 0;
+    });
+  })();
+</script>
 
   <script type="module" src="script.js"></script>
 
