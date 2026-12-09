@@ -11,13 +11,15 @@ function search() {
     let visible = 0;
 
     cards.forEach(card => {
-     const title = card.querySelector("h3")?.textContent || "";
-const description = card.querySelector("p")?.textContent || "";
-const keywords = card.dataset.search || "";
+      const title = card.querySelector("h3")?.textContent || "";
+      const description = card.querySelector("p")?.textContent || "";
+      const keywords = card.dataset.search || "";
+      const text = `${title} ${description} ${keywords}`.toLowerCase();
+      const matches = text.includes(query);
 
-const matches = `${title} ${description} ${keywords}`
-  .toLowerCase()
-  .includes(query);
+      card.hidden = !matches;
+      if (matches) visible++;
+    });
 
     groups.forEach(group => {
       group.hidden = !group.querySelector(".category-card:not([hidden])");
