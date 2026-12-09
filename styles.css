@@ -28,14 +28,13 @@
       text-transform: uppercase;
   }
 
-  h1 {
+  .directory h1 {
       margin: 0;
       font-size: clamp(2rem, 5vw, 3.25rem);
       letter-spacing: -.04em;
       line-height: 1.08;
      font-family: inherit;
-    margin-left: auto;
-    margin-right: auto;
+    text-align: center;
 
   }
 
@@ -65,13 +64,12 @@
       margin: 2.5rem 0;
   }
 
-  h2 {
+  .directory h2 {
       margin: 0 0 1rem;
       font-size: 1.35rem;
       letter-spacing: -.02em;
       font-family: inherit;
-    margin-left: auto;
-    margin-right: auto;
+    text-align: center;
 
   }
 
