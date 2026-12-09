@@ -1,6 +1,6 @@
 function search() {
   const input = document.getElementById("category-search");
-  if (!input) return; // This page has no search box
+  if (!input) return;
 
   const cards = [...document.querySelectorAll(".directory .category-card")];
   const groups = [...document.querySelectorAll(".directory .directory-group")];
@@ -11,9 +11,10 @@ function search() {
     let visible = 0;
 
     cards.forEach(card => {
-      const searchableText =
-        `${card.textContent} ${card.dataset.search || ""}`.toLowerCase();
-      const matches = searchableText.includes(query);
+      // Search the topic card's heading and description only.
+      const title = card.querySelector("h3")?.textContent || "";
+      const description = card.querySelector("p")?.textContent || "";
+      const matches = `${title} ${description}`.toLowerCase().includes(query);
 
       card.hidden = !matches;
       if (matches) visible++;
