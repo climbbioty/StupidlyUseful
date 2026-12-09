@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<main class="page">
+  <a class="site-name" href="{{ '/' | relative_url }}">Stupidly Useful</a>
+
+  <p class="notice">
+    This page is being worked on. The article list may be incomplete.
+  </p>
+
+  <h1>{{ page.title }}</h1>
+  <p class="intro">{{ page.description }}</p>
+
+  <h2>Articles</h2>
+  <ul class="article-list">
+    {% assign topic_articles = site.articles | where: "topic_id", page.topic_id %}
+    {% for article in topic_articles %}
+      <li>
+        <a href="{{ article.url | relative_url }}">{{ article.title }}</a>
+        <p>{{ article.description }}</p>
+      </li>
+    {% endfor %}
+  </ul>
+</main>
