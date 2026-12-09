@@ -159,3 +159,8 @@
 .directory-search {
   margin: 1.75rem auto 2.5rem;
 }
+
+.category-card[hidden],
+.directory-group[hidden] {
+  display: none !important;
+}
