@@ -1,0 +1,11 @@
+title: Stupidly Useful
+url: "https://climbbioty.github.io"
+baseurl: "/stupidlyuseful"
+
+collections:
+  topics:
+    output: true
+    permalink: /topics/:name/
+  articles:
+    output: true
+    permalink: /articles/:name/
