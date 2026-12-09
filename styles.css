@@ -1,4 +1,11 @@
-  .directory {
+h1,
+h2 {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.directory {
       --ink: #20251f;
       --muted: #687168;
       --line: #e3e7df;
