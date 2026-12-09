@@ -148,3 +148,14 @@
           min-height: auto;
       }
   }
+
+
+.directory-header {
+  max-width: 680px;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.directory-search {
+  margin: 1.75rem auto 2.5rem;
+}
