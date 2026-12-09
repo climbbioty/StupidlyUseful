@@ -21,6 +21,14 @@
       margin-bottom: 2rem;
   }
 
+.directory-header label,
+.directory-search {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
   .directory-kicker {
       margin: 0 0 .5rem;
       color: var(--accent);
