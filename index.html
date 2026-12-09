@@ -13,75 +13,25 @@ title: Home
 
 
 <main class="directory">
-<h1>Stupidly Useful</h1>
+  <h1>Stupidly Useful</h1>
   <h2>All the facts about situations you will never be in.</h2>
-  
-  <header class="directory-header">
-    <label for="category-search"><strong>Find a topic</strong></label>
-    <input class="directory-search" id="category-search" type="search" placeholder="Try “bear”, “ruins”, or “diamond”…" autocomplete="on">
-  </header>
 
-  <section class="directory-group" aria-labelledby="outdoors-heading">
-    <h2 id="outdoors-heading">Backcountry, Beasts, &amp; Brush</h2>
-    <div class="category-grid">
-      <a class="category-card" href="topics/weirdwildlife" data-search="wildlife encounters bears moose snakes crocodiles animals outdoors nature">
-        <span class="category-icon" aria-hidden="true">🐾</span><h3>Weird wildlife</h3><p>These are mostly for those who don't have animal telepathy</p>
-      </a>
-      <a class="category-card" href="/Niche nature" data-search="sun moon stars light gravity nature natural">
-        <span class="category-icon" aria-hidden="true">☀️</span><h3>Niche nature</h3><p>If these ever happen you're probably an astronaut</p>
-      </a>
-      <a class="category-card" href="/Outdoor Opportunities" data-search="outdoor skills navigation shelter water hiking camping preparation fire nature">
-        <span class="category-icon" aria-hidden="true">🌳</span><h3>Outdoor opportunities</h3><p>What to know in highly unfortunate environments</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="directory-group" aria-labelledby="culture-heading">
-    <h2 id="culture-heading">Crazy Culture</h2>
-    <div class="category-grid">
-      <a class="category-card" href="/Past" data-search="past culture manners polite time">
-        <span class="category-icon" aria-hidden="true">⏮️</span><h3>Past</h3><p>Things people used to do that you might need if you time travel</p>
-      </a>
-      <a class="category-card" href="/Present" data-search="current modern culture manners polite politics">
-        <span class="category-icon" aria-hidden="true">▶️</span><h3>Present</h3><p>Interesting things people around the world do now</p>
-      </a>
-      <a class="category-card" href="/Future" data-search="future time manners polite culture">
-        <span class="category-icon" aria-hidden="true">⏭️</span><h3>Future</h3><p>Strange guesses about what people will eventually do</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="directory-group" aria-labelledby="places-heading">
-    <h2 id="places-heading">Peculiar Places</h2>
-    <div class="category-grid">
-      <a class="category-card" href="/Strange structures" data-search="strange unique peculiar obscure building construction architect">
-        <span class="category-icon" aria-hidden="true">🏰</span><h3>Strange structures</h3><p>That moment when architects forgot to think</p>
-      </a>
-      <a class="category-card" href="/Inaccessible infrastructure" data-search="strange unique peculiar obscure building construction architect past ruins">
-        <span class="category-icon" aria-hidden="true">🛤️</span><h3>Inaccessible infastructure</h3><p>Cool stuff that empires etc. built</p>
-      </a>
-      <a class="category-card" href="/Obscure objects" data-search="strange unique peculiar obscure object item">
-        <span class="category-icon" aria-hidden="true">🛸</span><h3>Obscure objects</h3><p>Weird things to look at and where to find them</p>
-      </a>
-    </div>
-  </section>
-
-    <section class="directory-group" aria-labelledby="knowhow-heading">
-    <h2 id="knowhow-heading">Nonexistent Know-How</h2>
-    <div class="category-grid">
-      <a class="category-card" href="/Critical clutches" data-search="critical emergency help save">
-        <span class="category-icon" aria-hidden="true">🚨</span><h3>Critical clutches</h3><p>For when you almost take damage but now you know what to do</p>
-      </a>
-      <a class="category-card" href="/Useless understanding" data-search="understand language code signs">
-        <span class="category-icon" aria-hidden="true">✍️</span><h3>Useless understanding</h3><p>Now you can understand that which you will never interact with</p>
-      </a>
-      <a class="category-card" href="/Extravagant engineering" data-search="items past method build engineer craft smith">
-        <span class="category-icon" aria-hidden="true">🛠️</span><h3>Extravagant engineering</h3><p>Building things with now useless methods that are still awesome</p>
-      </a>
-    </div>
-  </section>
-
-  <p class="no-results" id="no-results" hidden>No categories match that search. Try another word.</p>
+  {% for category in site.data.categories %}
+    <section class="directory-group">
+      <h2>{{ category.title }}</h2>
+      <div class="category-grid">
+        {% for topic in category.topics %}
+          <a class="category-card"
+             href="{{ topic.url | relative_url }}"
+             data-search="{{ topic.keywords }}">
+            <span class="category-icon" aria-hidden="true">{{ topic.icon }}</span>
+            <h3>{{ topic.title }}</h3>
+            <p>{{ topic.description }}</p>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
 </main>
 
   <script type="module" src="script.js"></script>
