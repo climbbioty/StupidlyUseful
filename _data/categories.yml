@@ -4,7 +4,19 @@
       description: "These are mostly for those who don't have animal telepathy."
       icon: "🐾"
       url: "/topics/weird-wildlife/"
-      keywords: "wildlife bears moose snakes"
+      keywords: "wildlife encounters bears moose snakes crocodiles animals outdoors nature"
+
+    - title: "Niche nature"
+      description: "If these ever happen you're probably an astronaut."
+      icon: "☀️"
+      url: "/topics/niche-nature/"
+      keywords: "sun moon stars light gravity nature natural"
+
+    - title: "Outdoor opportunities"
+      description: "What to know in highly unfortunate environments."
+      icon: "🌳"
+      url: "/topics/outdoor-opportunities/"
+      keywords: "outdoor skills navigation shelter water hiking camping preparation fire nature"
 
 - title: "Crazy Culture"
   topics:
@@ -12,4 +24,56 @@
       description: "Things people used to do that you might need if you time travel."
       icon: "⏮️"
       url: "/topics/past/"
-      keywords: "past history culture time travel"
+      keywords: "past culture manners polite time history"
+
+    - title: "Present"
+      description: "Interesting things people around the world do now."
+      icon: "▶️"
+      url: "/topics/present/"
+      keywords: "current modern culture manners polite politics"
+
+    - title: "Future"
+      description: "Strange guesses about what people will eventually do."
+      icon: "⏭️"
+      url: "/topics/future/"
+      keywords: "future time manners polite culture"
+
+- title: "Peculiar Places"
+  topics:
+    - title: "Strange structures"
+      description: "That moment when architects forgot to think."
+      icon: "🏰"
+      url: "/topics/strange-structures/"
+      keywords: "strange unique peculiar obscure building construction architect"
+
+    - title: "Inaccessible infrastructure"
+      description: "Cool stuff that empires and others built."
+      icon: "🛤️"
+      url: "/topics/inaccessible-infrastructure/"
+      keywords: "strange unique peculiar obscure building construction architect past ruins"
+
+    - title: "Obscure objects"
+      description: "Weird things to look at and where to find them."
+      icon: "🛸"
+      url: "/topics/obscure-objects/"
+      keywords: "strange unique peculiar obscure object item"
+
+- title: "Nonexistent Know-How"
+  topics:
+    - title: "Critical clutches"
+      description: "For when you almost take damage, but now you know what to do."
+      icon: "🚨"
+      url: "/topics/critical-clutches/"
+      keywords: "critical emergency help save"
+
+    - title: "Useless understanding"
+      description: "Now you can understand something you may never interact with."
+      icon: "✍️"
+      url: "/topics/useless-understanding/"
+      keywords: "understand language code signs"
+
+    - title: "Extravagant engineering"
+      description: "Building things with now-useless methods that are still awesome."
+      icon: "🛠️"
+      url: "/topics/extravagant-engineering/"
+      keywords: "items past method build engineer craft smith"
