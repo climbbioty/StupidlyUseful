@@ -1,0 +1,15 @@
+- title: "Backcountry, Beasts, & Brush"
+  topics:
+    - title: "Weird wildlife"
+      description: "These are mostly for those who don't have animal telepathy."
+      icon: "🐾"
+      url: "/topics/weird-wildlife/"
+      keywords: "wildlife bears moose snakes"
+
+- title: "Crazy Culture"
+  topics:
+    - title: "Past"
+      description: "Things people used to do that you might need if you time travel."
+      icon: "⏮️"
+      url: "/topics/past/"
+      keywords: "past history culture time travel"
