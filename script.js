@@ -11,14 +11,13 @@ function search() {
     let visible = 0;
 
     cards.forEach(card => {
-      // Search the topic card's heading and description only.
-      const title = card.querySelector("h3")?.textContent || "";
-      const description = card.querySelector("p")?.textContent || "";
-      const matches = `${title} ${description}`.toLowerCase().includes(query);
+     const title = card.querySelector("h3")?.textContent || "";
+const description = card.querySelector("p")?.textContent || "";
+const keywords = card.dataset.search || "";
 
-      card.hidden = !matches;
-      if (matches) visible++;
-    });
+const matches = `${title} ${description} ${keywords}`
+  .toLowerCase()
+  .includes(query);
 
     groups.forEach(group => {
       group.hidden = !group.querySelector(".category-card:not([hidden])");
