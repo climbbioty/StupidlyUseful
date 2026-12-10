@@ -17,7 +17,7 @@ title: Home
   <h2>All the facts about situations you will never be in.</h2>
 
   {% for category in site.data.categories %}
-    <section class="directory-group" id="{{ category.title | slugify }}>
+    <section class="directory-group" id="{{ category.title | slugify }}">
       <h2>{{ category.title }}</h2>
       <div class="category-grid">
         {% for topic in category.topics %}
