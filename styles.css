@@ -256,8 +256,7 @@ body {
   }
 }
 
-.category-description {
-  max-width: 680px;
+.page .intro {
   margin: .9rem auto 2rem;
   text-align: center;
 }
