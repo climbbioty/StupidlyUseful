@@ -18,7 +18,9 @@ title: Home
 
   {% for category in site.data.categories %}
     <section class="directory-group" id="{{ category.title | slugify }}">
-      <h2>{{ category.title }}</h2>
+      <h2>
+  <a href="{{ category.url | relative_url }}">{{ category.title }}</a>
+</h2>
       <div class="category-grid">
         {% for topic in category.topics %}
           <a class="category-card"
