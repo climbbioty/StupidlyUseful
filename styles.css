@@ -260,3 +260,8 @@ body {
   margin: .9rem auto 2rem;
   text-align: center;
 }
+
+.category-card:link,
+.category-card:visited {
+  color: inherit;
+}
