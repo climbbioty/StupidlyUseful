@@ -1,4 +1,4 @@
 ---
 layout: category
-title: "Nonexistent Know-how"
+title: "Nonexistent Know-How"
 ---
