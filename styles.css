@@ -261,7 +261,7 @@ body {
   text-align: center;
 }
 
-.category:link,
-.category:visited {
-  color: #a6c6a3;
+.directory-group h2 a:link,
+.directory-group h2 a:visited {
+  color: var(--ink);
 }
