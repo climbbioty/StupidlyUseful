@@ -261,7 +261,7 @@ body {
   text-align: center;
 }
 
-.category-card:link,
-.category-card:visited {
-  color: efe;
+.category:link,
+.category:visited {
+  color: fff;
 }
