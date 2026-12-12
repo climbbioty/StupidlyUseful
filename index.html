@@ -21,7 +21,7 @@ title: Home
       <h2>
   <a href="{{ category.url | relative_url }}">{{ category.title }}</a>
 </h2>
-      <div class="category-grid">
+      <div class="category-grid horizontal-scroll">
         {% for topic in category.topics %}
           <a class="category-card"
              href="{{ topic.url | relative_url }}"
