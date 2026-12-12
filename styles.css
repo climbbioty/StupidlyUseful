@@ -62,6 +62,10 @@ body {
   line-height: 1.08;
 }
 
+.page h1 {
+    margin-bottom: 1.5rem;
+}
+
 .directory-intro,
 .intro {
   max-width: 680px;
