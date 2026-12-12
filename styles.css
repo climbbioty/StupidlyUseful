@@ -265,3 +265,16 @@ body {
 .directory-group h2 a:visited {
   color: var(--ink);
 }
+
+.horizontal-scroll {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: .5rem 0 1rem;
+  scroll-snap-type: x mandatory;
+}
+
+.horizontal-scroll .category-card {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+}
