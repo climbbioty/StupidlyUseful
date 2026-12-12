@@ -19,6 +19,12 @@
       url: "/topics/outdoor-opportunities/"
       keywords: "outdoor skills navigation shelter water hiking camping preparation fire nature"
 
+      - title: "Fantastic food"
+      description: "Some food is natural, some food is artificial, and some is astonishing."
+      icon: "🍎"
+      url: "/topics/outdoor-opportunities/"
+      keywords: "food apple nature artifical"
+
 - title: "Crazy Culture"
   url: "/categories/crazy-culture/"
   topics:
